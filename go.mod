@@ -1,8 +1,6 @@
 module github.com/rprtr258/xerr
 
-go 1.21
-
-toolchain go1.21.0
+go 1.25.0
 
 replace github.com/rprtr258/assert => ../assert
 
@@ -15,5 +13,5 @@ require (
 	github.com/rprtr258/fun v0.0.6 // indirect
 	github.com/rprtr258/scuf v0.0.2 // indirect
 	golang.org/x/sys v0.11.0 // indirect
-	golang.org/x/text v0.12.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
